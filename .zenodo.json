@@ -1,0 +1,140 @@
+{
+  "title": "Generalization in Artificial Intelligence: Definition, Clarification, Criteria, and Boundaries",
+  "creators": [
+    {
+      "name": "Yu, Yugui",
+      "affiliation": "YYG Strategy Lab",
+      "orcid": "0009-0001-7217-4179"
+    }
+  ],
+  "description": "“Generalization” is a word that nearly every claim about the capabilities of large models relies on, but it is one of the few words that still have no accepted definition. The machine learning literature uses it for the gap between training and test performance, capability research for the ability to handle situations not previously encountered, and psychology and the literature in the humanities and social sciences for the extension of a learned response or an obtained conclusion to new objects. Two opposite interpretations arise from these usages and coexist: one takes generalization as a mark of intelligence, the other as a risk to be guarded against. This paper gives up an assumption shared by both interpretations, that generalization has a direction of its own, and replaces it with a distinction. A generalization claim has two coordinates: the range coordinate answers which kind of novelty is covered, and the evaluation coordinate answers what counts as better. The paper establishes four results. First, generalization is the relation by which a capacity predicate takes a value relative to a reference set; it is a relation among a system, a capacity predicate, a reference set, a reading method, and resource conditions. That the relation itself carries no evaluative direction is a stipulation, and it differs from the common usage in machine learning, where a model is said to generalize well. Second, the evaluation coordinate is a component that definitions of intelligence already contain; the paper divides it into two evaluation functions. The behavioral evaluation function, the one the system is actually optimized against, fixes the direction of behavior; the declared evaluation function, the one the claimant uses to obtain a reading of the system, fixes whether a reading counts for or against the system. The goal the system learns can still depart from the behavioral evaluation function even when that function is not at fault. Intelligence is a capacity concept; the reading of intelligence is the aggregate of the readings of generalization under the declared evaluation function and its aggregation rule, not a definition of intelligence. Third, a generalization claim must carry eight declarations, and the step from a score to a capacity is an inference. The attainment threshold and the reading method must be declared, and these two requirements already have a legal form: the European Union's AI Act requires that the levels and metrics of accuracy of high-risk AI systems be declared in the instructions of use. Fourth, the opposite end of generalization on the range coordinate is memorization, not hallucination. On the narrower interpretation taken here, hallucination is an inconsistency between an output and a source, the facts, or an instruction; it lies on the evaluation side. Its explanations fall by relation to generalization into six exhaustive classes: two in which generalization goes wrong, one in which no generalization takes place, and three in which the fault does not lie in generalization. In the human-referential fitting theory of AGI, generality is the relational property whose reference set is the open set of human practice and whose evaluation function is declared. Nine falsification clauses state the conditions under which the paper's claims, or their premises, fail, together with five tests that can be carried out now.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "v1.0.0",
+  "language": "eng",
+  "keywords": [
+    "generalization",
+    "capacity concept",
+    "relational property",
+    "evaluation function",
+    "reference set",
+    "hallucination",
+    "misgeneralization",
+    "goal misgeneralization",
+    "overgeneralization",
+    "memorization",
+    "benchmark evaluation",
+    "construct validity",
+    "evaluation methodology",
+    "AI Act",
+    "falsification clauses",
+    "intelligence",
+    "artificial general intelligence",
+    "AGI",
+    "large language models",
+    "human-referential fitting theory",
+    "泛化",
+    "能力概念",
+    "关系属性",
+    "评价函数",
+    "参照集",
+    "幻觉",
+    "错误泛化",
+    "过度泛化",
+    "证伪条款",
+    "通用人工智能",
+    "人本拟合论"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/yuyuguilab/ai-generalization",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.23391808",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23355929",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23488465",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23969047",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24096361",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24554632",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24744012",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.25000897",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.25366040",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.25474482",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://yuyuguilab.github.io/",
+      "relation": "references",
+      "resource_type": "publication"
+    }
+  ],
+  "additional_descriptions": [
+    {
+      "description": "Manuscript in English and Chinese editions (paper.pdf / paper_zh.pdf), licensed CC BY 4.0; the two editions are parallel translations with a shared bibliography of 112 entries numbered by first citation. Author contact: they4897@gmail.com. The paper is part of the human-referential fitting theory program (concept DOI 10.5281/zenodo.23391808) and is the twelfth paper of the series. Nine falsification clauses are stated in Section 7.1 and five tests in Section 7.2.",
+      "type": {
+        "id": "notes"
+      }
+    },
+    {
+      "description": "“泛化”是关于大模型能力的几乎每一句断言都要用到的词，却是少数尚无公认定义的词之一。机器学习文献用它指训练与测试之间的差距，能力研究用它指处理未遇情形的能力，心理学与人文社会科学文献用它指把已经学会的反应或者已经得到的结论推广到新的对象。两种相反的读法由此并存：一种把泛化当作智能的标志，另一种把它当作需要提防的风险。本文放弃两种读法共有的一个假定，即泛化本身有方向，代之以一个区分：一条泛化主张有两个坐标，范围坐标回答覆盖了哪一种新，评价坐标回答朝哪个方向算好。本文确立四项结果。第一，泛化是能力谓词相对于参照集取值的关系，即系统、能力谓词、参照集、读数方式与资源条件之间的关系；关系本身不带评价方向，这是一句规定，与机器学习里“泛化得好”的通行用法不同。第二，评价坐标是智能的定义里原有的部件，本文把它分为两个评价函数：系统实际被优化时所依据的行为评价函数给行为定方向，主张者据以读数的声明评价函数给读数定褒贬。行为评价函数没有错时，系统学到的目标仍可能与它分离。智能是能力概念；泛化的诸读数按声明评价函数与合成规则合成，得到的是对智能的读出，不是智能的定义。第三，一条泛化主张须带八项声明，从分数到能力是一次推断。达标线与读数方式须声明，这两条在欧盟《人工智能法》里已有法规上的形态：它要求在使用说明里声明高风险系统的准确性水平与度量。第四，泛化在范围坐标上的另一端是记忆，不是幻觉；本文取较窄的读法：幻觉是输出相对于来源、事实或指令的不一致，落在评价一侧。它的解释按与泛化的关系归为穷尽的六类：两类错在泛化，一类没有发生泛化，三类错不在泛化。在 AGI 人本拟合论中，通用性是这样一种关系属性：参照集取人类实践开放集，并且声明了评价函数。文末九条证伪条款写明本文的主张及其前提在什么条件下不成立，并给出五项现在就能做的检验。",
+      "type": {
+        "id": "abstract"
+      },
+      "lang": {
+        "id": "zho"
+      }
+    }
+  ],
+  "additional_titles": [
+    {
+      "title": "人工智能的泛化：定义、澄清、判据与边界",
+      "lang": {
+        "id": "zho"
+      },
+      "type": {
+        "id": "translated-title"
+      }
+    }
+  ]
+}
