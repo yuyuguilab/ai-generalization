@@ -1,5 +1,7 @@
 [English](README.md) | **简体中文**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25618045.svg)](https://doi.org/10.5281/zenodo.25618045)
+
 # 人工智能的泛化：定义、澄清、判据与边界
 
 **余玉桂**（余玉桂战略研究室）
@@ -30,14 +32,17 @@ tectonic paper.tex      # 英文版
 
 ## 引用方式
 
-首次发布后此处补充 Zenodo DOI。
+Yugui Yu. *Generalization in Artificial Intelligence: Definition, Clarification, Criteria, and Boundaries*. Zenodo, v1.0.0. doi:[10.5281/zenodo.25618045](https://doi.org/10.5281/zenodo.25618045) (concept DOI; resolves to the latest version)
 
 ```bibtex
 @article{yu2026generalization,
   author  = {Yugui Yu},
   title   = {Generalization in Artificial Intelligence: Definition, Clarification, Criteria, and Boundaries},
   journal = {Zenodo},
-  year    = {2026}
+  year    = {2026},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.25618045},
+  url     = {https://doi.org/10.5281/zenodo.25618045}
 }
 ```
 

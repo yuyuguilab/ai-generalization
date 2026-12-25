@@ -1,5 +1,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25618045.svg)](https://doi.org/10.5281/zenodo.25618045)
+
 # Generalization in Artificial Intelligence: Definition, Clarification, Criteria, and Boundaries
 
 **Yugui Yu** (YYG Strategy Lab)
@@ -30,14 +32,17 @@ Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads 
 
 ## Cite
 
-A Zenodo DOI will be added here upon first release.
+Yugui Yu. *Generalization in Artificial Intelligence: Definition, Clarification, Criteria, and Boundaries*. Zenodo, v1.0.0. doi:[10.5281/zenodo.25618045](https://doi.org/10.5281/zenodo.25618045) (concept DOI; resolves to the latest version)
 
 ```bibtex
 @article{yu2026generalization,
   author  = {Yugui Yu},
   title   = {Generalization in Artificial Intelligence: Definition, Clarification, Criteria, and Boundaries},
   journal = {Zenodo},
-  year    = {2026}
+  year    = {2026},
+  version = {v1.0.0},
+  doi     = {10.5281/zenodo.25618045},
+  url     = {https://doi.org/10.5281/zenodo.25618045}
 }
 ```
 
